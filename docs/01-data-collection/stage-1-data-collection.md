@@ -21,7 +21,7 @@ Cơ sở chọn cỡ mẫu: 300–500K interactions là mức đở để một 
 
 Vì dữ liệu recommendation tiếng Việt sẵn có rất ít, nên ưu tiên 4 nguồn học thuật đã được công bố sau đây — rủi ro pháp lý gần như bằng 0 vì đã được công bố cho mục đích nghiên cứu:
 
-| Nguồn | Nơi lấy | Nội dung | Vai trò cho đồ án |
+| Nguồn | Nơi lấy | Nội dung | Vai trò |
 | --- | --- | --- | --- |
 | **ViEcomRec** | GitHub: linh222/face\_cleanser\_recommendation\_dataset | 369.099 user-item interactions thật trên ngành mỹ phẩm (face cleanser) tại sàn TMĐT Việt Nam; công bố tại hội nghị CSoNet 2023 | **Nguồn chính** cho ma trận tương tác — đã đúng định dạng recommendation, không phải tự dựng |
 | ViSpamDetectionv2 / ViSpamReviews | HuggingFace: clapAI/ViSpamDetectionv2 | \~19.000–23.000 review gắn nhãn spam/không-spam từ Tiki & Shopee | Lọc review rác, làm text feature content-based |
